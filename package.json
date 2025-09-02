@@ -1,0 +1,42 @@
+{
+  "name": "test-runner",
+  "version": "1.0.0",
+  "description": "Automated UI testing framework with screenshot capabilities for games across different locales and devices",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node tools/test-runner.js",
+    "test:paytable": "node tests/paytable.js",
+    "test:popups": "node tests/popups.js",
+    "test:splashscreen": "node tests/splashscreen.js",
+    "test:all-locales": "node tools/locale.js"
+  },
+  "keywords": [
+    "testing",
+    "ui",
+    "screenshots",
+    "automation",
+    "games",
+    "localization"
+  ],
+  "author": "Andreea Selegean",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "dotenv": "^16.3.1",
+    "inquirer": "^9.2.0",
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.1.1",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "eslint": "^8.45.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+
+
+    cat package.json    hello
+  }
+}
